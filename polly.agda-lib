@@ -1,0 +1,5 @@
+name: polly
+include: .
+depend: standard-library
+flags:
+  - --cubical-compatible
